@@ -1,8 +1,8 @@
-- 👋 Hi, I’m Sathiyanarayanan Palani (@Palani-SN)
-- 👀 I am good at providing solutions for the problems via possibilites in the tech realms as a Solutions Architect.
-- 🌱 specialized in 0-1 developmental phase
-- 💞️ Interested in (Entrepreneurship / Problem Solving / POC Development)
-- 📫 Reach me @ mail id : psn396@gmail.com
+- Hi, I’m Sathiyanarayanan Palani (@Palani-SN)
+- I am good at providing solutions for the problems via possibilites in the tech realms as a Solutions Architect.
+- specialized in 0-1 developmental phase
+- Interested in (Entrepreneurship / Problem Solving / POC Development)
+- Reach me @ mail id : psn396@gmail.com
 
 ## 📦 Open Source PyPI Projects & Stats Overview
 
