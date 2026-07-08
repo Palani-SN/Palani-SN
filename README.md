@@ -1,7 +1,6 @@
 - Hi, I’m Sathiyanarayanan Palani (@Palani-SN)
-- I am good at providing solutions for the problems via possibilites in the tech realms as a Solutions Architect.
-- specialized in 0-1 developmental phase
-- Interested in (Entrepreneurship / Problem Solving / POC Development)
+- I'm an Independent AI safety researcher and software engineer with 8+ years of production experience, transitioning full-time into mechanistic interpretability and LLM safety research.
+- Interested in (Interpretability / AI Safety / Beneficial Deployment / Founding / Field Building)
 - Reach me @ mail id : psn396@gmail.com
 
 ## 📦 Open Source PyPI Projects & Stats Overview
