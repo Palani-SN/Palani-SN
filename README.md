@@ -16,7 +16,7 @@ All packages available via [PyPI](https://pypi.org/user/Palani-SN/) and GitHub.
 | `idaikuri` | A **simple, generic template engine** for document/text generation and parsing. | ![PyPI version](https://img.shields.io/pypi/v/IdaiKuri) | ![Monthly](https://pepy.tech/badge/idaikuri/month) | ![Total](https://pepy.tech/badge/idaikuri) | [PyPI](https://pypi.org/project/IdaiKuri/) | [GitHub](https://github.com/Palani-SN/idaikuri) |
 | `thodarkuri` | A **recursive, programmable template engine** for structured document parsing & generation. | ![PyPI version](https://img.shields.io/pypi/v/ThodarKuri) | ![Monthly](https://pepy.tech/badge/thodarkuri/month) | ![Total](https://pepy.tech/badge/thodarkuri) | [PyPI](https://pypi.org/project/ThodarKuri/) | [GitHub](https://github.com/Palani-SN/ThodarKuri) |
 | `py4mbd` | A framework for implementing **Model-Based Design (MBD)** workflows in Python *(in progress)*. | ![PyPI version](https://img.shields.io/pypi/v/py4mbd) | ![Monthly](https://pepy.tech/badge/py4mbd/month) | ![Total](https://pepy.tech/badge/py4mbd) | [PyPI](https://pypi.org/project/py4mbd/) | [GitHub](https://github.com/Palani-SN/py4mbd) |
-
+| `QBMP` | **Quoins, Bricks, Mortar & Pointing** - Declarative synthetic dataset generation through mathematical modelling *(Getting Started)*. | ![PyPI version](https://img.shields.io/pypi/v/QBMP) | ![Monthly](https://pepy.tech/badge/QBMP/month) | ![Total](https://pepy.tech/badge/QBMP) | [PyPI](https://pypi.org/project/QBMP/) | [GitHub](https://github.com/Palani-SN/QBMP) |
 > Powered by [pepy.tech](https://pepy.tech/) — badges auto-update daily.
 
 ---
