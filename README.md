@@ -1,5 +1,5 @@
 - Hi, I’m Sathiyanarayanan Palani (@Palani-SN)
-- I'm an Independent AI safety researcher and software engineer with 8+ years of production experience, transitioning full-time into mechanistic interpretability and LLM safety research.
+- I'm an Independent AI safety researcher and software engineer with 9+ years of production experience, transitioning full-time into mechanistic interpretability and LLM safety research.
 - Interested in (Interpretability / AI Safety / Beneficial Deployment / Founding / Field Building)
 - Reach me @ mail id : psn396@gmail.com
 
